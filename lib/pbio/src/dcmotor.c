@@ -121,8 +121,8 @@ pbio_error_t pbio_dcmotor_setup(pbio_dcmotor_t *dcmotor, lego_device_type_id_t t
     }
 
     // Load settings for this motor
-    dcmotor->max_voltage = pbio_servo_get_max_voltage(type);
-    dcmotor->max_voltage_hardware = dcmotor->max_voltage;
+    dcmotor->max_voltage = 12000;
+    dcmotor->max_voltage_hardware = 12000;
 
     // Set direction and state
     dcmotor->direction = direction;
